@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio and CV website for Hemant Sharma."
+    />
+    <title>Hemant Sharma | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scroll-progress-bar"></span>
+    </div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="sky-live" aria-hidden="true">
+      <div class="sun-orbit">
+        <div class="sun-core"></div>
+      </div>
+      <span class="star star-1"></span>
+      <span class="star star-2"></span>
+      <span class="star star-3"></span>
+    </div>
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top">Hemant Sharma</a>
+      <nav class="nav">
+        <a href="#top">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="theme-switcher" aria-label="Color theme switcher">
+        <button class="theme-dot theme-dot-ocean" data-theme="ocean" aria-label="Ocean theme" title="Ocean"></button>
+        <button class="theme-dot theme-dot-sunset" data-theme="sunset" aria-label="Sunset theme" title="Sunset"></button>
+        <button class="theme-dot theme-dot-forest" data-theme="forest" aria-label="Forest theme" title="Forest"></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero panel" id="about">
+        <div class="hero-text reveal">
+          <p class="kicker">Portfolio 2026</p>
+          <h1><span class="name-gradient">Hemant Sharma</span></h1>
+          <p class="subtitle">Computer Science Engineer</p>
+          <p class="typing-line"><span id="typed-role"></span><span class="caret">|</span></p>
+          <p class="lead">
+            Passionate developer focused on problem-solving, AI-powered applications,
+            and practical data analysis. I build clean, effective solutions with
+            optimized code and user-first thinking.
+          </p>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/hemant" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/Hemantt-99" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:hemants8182@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Contact Me</a>
+            <a class="btn btn-ghost" href="cv.pdf" download>Download CV</a>
+          </div>
+          <div class="hero-metrics">
+            <article>
+              <strong class="count-up" data-target="8.13" data-decimals="2">0</strong>
+              <span>CGPA</span>
+            </article>
+            <article>
+              <strong class="count-up" data-target="3">0</strong>
+              <span>Major Projects</span>
+            </article>
+            <article>
+              <strong><span class="count-up" data-target="40">0</span> Days</strong>
+              <span>DSA Training</span>
+            </article>
+            <article>
+              <strong id="live-status" class="status-live">Available</strong>
+              <span>For Opportunities</span>
+            </article>
+          </div>
+        </div>
+
+        <figure class="hero-photo reveal delay-1">
+          <img class="profile-img" src="assets/profile.jpg" alt="Hemant Sharma profile photo" />
+          <figcaption>Hemant Sharma</figcaption>
+        </figure>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <section class="panel reveal" id="skills">
+        <div class="section-head">
+          <h2>My Skills</h2>
+          <p>Tools and strengths I use to build practical, high-impact software.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group">
+            <i class="fa-solid fa-code" aria-hidden="true"></i>
+            <h3>Languages</h3>
+            <ul class="skill-bars">
+              <li><span>C++</span><div><em style="width: 90%"></em></div></li>
+              <li><span>Python</span><div><em style="width: 86%"></em></div></li>
+              <li><span>Java</span><div><em style="width: 78%"></em></div></li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+            <h3>Tools and Platforms</h3>
+            <ul class="skill-bars">
+              <li><span>Git and Linux</span><div><em style="width: 84%"></em></div></li>
+              <li><span>SQL</span><div><em style="width: 82%"></em></div></li>
+              <li><span>Excel</span><div><em style="width: 88%"></em></div></li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+            <h3>Soft Skills</h3>
+            <ul class="skill-bars">
+              <li><span>Problem-Solving</span><div><em style="width: 92%"></em></div></li>
+              <li><span>Leadership</span><div><em style="width: 85%"></em></div></li>
+              <li><span>Adaptability</span><div><em style="width: 89%"></em></div></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <section class="panel reveal" id="projects">
+        <div class="section-head">
+          <h2>My Projects</h2>
+          <p>Selected work focused on AI, analytics, and user-centric implementation.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="pill">NLP</span>
+            <h3>AI Chatbot Which Serves as Product Review Analyzer</h3>
+            <p class="muted">March 2025</p>
+            <p>
+              Implemented sentiment detection and key insight extraction from customer
+              reviews with real-time summarization and an intuitive chatbot interface.
+            </p>
+            <div class="stack-tags">
+              <span>Python</span>
+              <span>NLP</span>
+              <span>AI Chatbot</span>
+            </div>
+            <a href="https://github.com/Hemantt-99" target="_blank" rel="noreferrer">View Code</a>
+          </article>
+          <article class="project-card">
+            <span class="pill">Data Analytics</span>
+            <h3>US Border Crossing Entry Data Analysis</h3>
+            <p class="muted">April 2025</p>
+            <p>
+              Analyzed crossing trends with Python, Pandas, NumPy, Matplotlib, and
+              Seaborn to identify peak timings and transport mode patterns.
+            </p>
+            <div class="stack-tags">
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Seaborn</span>
+            </div>
+            <a href="https://github.com/Hemantt-99" target="_blank" rel="noreferrer">View Code</a>
+          </article>
+          <article class="project-card">
+            <span class="pill">Dashboard</span>
+            <h3>Excel Dashboard on Netflix Users Database</h3>
+            <p class="muted">May 2025</p>
+            <p>
+              Built an interactive analytics dashboard using pivot tables, slicers,
+              charts, and conditional formatting to reveal user behavior insights.
+            </p>
+            <div class="stack-tags">
+              <span>Excel</span>
+              <span>Pivot Tables</span>
+              <span>Visualization</span>
+            </div>
+            <a href="https://github.com/Hemantt-99" target="_blank" rel="noreferrer">View Code</a>
+          </article>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <section class="panel reveal" id="achievements">
+        <div class="section-head">
+          <h2>Achievements and Training</h2>
+          <p>Learning milestones that shaped my technical foundation.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Summer Training, Hit Bullseye</h3>
+          <p class="muted">June 2025 - July 2025</p>
+          <p>
+            Completed 40 days of offline DSA practice covering arrays, linked lists,
+            stacks, queues, trees, and graphs with strong focus on optimized coding.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3>Core Outcome</h3>
+          <p class="muted">Problem-Solving and Algorithmic Thinking</p>
+          <p>
+            Solved multiple coding assessments and improved complexity analysis skills
+            for practical software engineering problems.
+          </p>
+        </div>
+      </section>
+
+      <div class="section-divider" aria-hidden="true"></div>
+
+      <section class="grid two-col" id="education">
+        <article class="panel reveal education-timeline">
+          <div class="section-head">
+            <h2>Education</h2>
+            <p>Academic track focused on software engineering and systems thinking.</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Lovely Professional University, Phagwara</h3>
+            <p class="muted">B.Tech in Computer Science and Engineering • Nov 2019 - Present</p>
+            <p>CGPA: 8.13</p>
+          </div>
+          <div class="timeline-item">
+            <h3>DVPS, Baddi, Himachal Pradesh</h3>
+            <p class="muted">Intermediate (PCM) • Mar 2023 - May 2023</p>
+            <p>Percentage: 72</p>
+          </div>
+          <div class="timeline-item">
+            <h3>DVPS, Baddi, Himachal Pradesh</h3>
+            <p class="muted">Matriculation • Mar 2021 - May 2021</p>
+            <p>Percentage: 73</p>
+          </div>
+        </article>
+
+        <article class="panel reveal">
+          <div class="section-head">
+            <h2>Certifications</h2>
+            <p>Certified courses and competitive achievements.</p>
+          </div>
+          <ul class="simple-list">
+            <li>Binary Blitz, Coding Ninjas 24 Hours Hackathon (Mar 2024)</li>
+            <li>Software Engineering and Testing, Coursera, Hong Kong University (May 2024)</li>
+            <li>The Bits and Bytes of Computing Networks, Coursera (Sep 2024)</li>
+            <li>Cloud Computing, NPTEL, IIT Kharagpur (Apr 2025)</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel reveal" id="contact">
+        <div class="section-head">
+          <h2>Get In Touch</h2>
+          <p>Open to internships, collaborations, and software engineering opportunities.</p>
+        </div>
+        <div class="contact-grid">
+          <article>
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <a href="mailto:hemants8182@gmail.com">hemants8182@gmail.com</a>
+          </article>
+          <article>
+            <i class="fa-solid fa-phone"></i>
+            <h3>Phone</h3>
+            <a href="tel:+918219427767">+91 8219427767</a>
+          </article>
+          <article>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/hemant" target="_blank" rel="noreferrer">linkedin.com/in/hemant</a>
+          </article>
+          <article>
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+            <a href="https://github.com/Hemantt-99" target="_blank" rel="noreferrer">github.com/Hemantt-99</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Hemant Sharma</p>
+    </footer>
+
+    <nav class="mobile-dock" aria-label="Mobile navigation">
+      <a href="#top">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>

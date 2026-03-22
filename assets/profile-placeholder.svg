@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="desc">Placeholder image with initials for profile slot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2744" />
+      <stop offset="100%" stop-color="#163a63" />
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#47d7b0" />
+      <stop offset="100%" stop-color="#67a5ff" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg)" rx="42" />
+  <circle cx="500" cy="500" r="305" fill="none" stroke="url(#ring)" stroke-width="24" opacity="0.9" />
+  <circle cx="500" cy="440" r="120" fill="#9dc4f4" opacity="0.92" />
+  <path d="M250 760c0-138 112-250 250-250s250 112 250 250" fill="#9dc4f4" opacity="0.92" />
+  <text x="500" y="910" font-size="76" text-anchor="middle" fill="#dcebff" font-family="Manrope, Arial, sans-serif" letter-spacing="5">HEMANT SHARMA</text>
+</svg>
