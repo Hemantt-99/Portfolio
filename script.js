@@ -220,6 +220,7 @@ if (themeButtons.length > 0) {
 const revealEls = document.querySelectorAll(".reveal");
 const navLinks = document.querySelectorAll('.nav a, .mobile-dock a');
 const sectionEls = document.querySelectorAll('main section[id], header[id]');
+const tiltCards = document.querySelectorAll('.project-card, .skill-group, .journey-card, .contact-grid article');
 
 const io = new IntersectionObserver(
   entries => {
@@ -264,3 +265,20 @@ sectionEls.forEach(section => {
     sectionObserver.observe(section);
   }
 });
+
+if (window.matchMedia('(min-width: 981px)').matches) {
+  tiltCards.forEach(card => {
+    card.addEventListener('mousemove', event => {
+      const rect = card.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      const rotateY = ((x / rect.width) - 0.5) * 8;
+      const rotateX = (0.5 - (y / rect.height)) * 8;
+      card.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateY(-4px)`;
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = '';
+    });
+  });
+}

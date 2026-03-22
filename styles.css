@@ -679,6 +679,7 @@ h2 {
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.02);
   padding: 0.95rem;
+  transform-style: preserve-3d;
   transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease;
 }
 
@@ -745,6 +746,7 @@ h2 {
   border-radius: 16px;
   padding: 0.95rem;
   background: rgba(255, 255, 255, 0.03);
+  transform-style: preserve-3d;
   transition: transform 200ms ease, border-color 200ms ease, background-color 200ms ease;
   position: relative;
   overflow: hidden;
@@ -784,6 +786,30 @@ h2 {
   transform: translateY(-4px);
   border-color: var(--accent-2);
   background: var(--soft-glow);
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.journey-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.95rem;
+  background: rgba(255, 255, 255, 0.03);
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.journey-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-2);
+}
+
+.journey-card p {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
 }
 
 .pill {
@@ -910,6 +936,33 @@ h2 {
   gap: 0.75rem;
 }
 
+.contact-cta {
+  margin: 0.4rem 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.contact-cta p {
+  margin: 0;
+  font-family: "Sora", sans-serif;
+  font-size: 1rem;
+}
+
+.contact-cta .btn {
+  white-space: nowrap;
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.contact-cta .btn:hover {
+  box-shadow: 0 0 18px var(--soft-glow);
+}
+
 .contact-grid article {
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -998,6 +1051,7 @@ h2 {
 
 @media (max-width: 980px) {
   .hero,
+  .journey-grid,
   .skills-grid,
   .project-grid,
   .grid.two-col,
@@ -1051,18 +1105,46 @@ h2 {
   }
 
   .site-header {
-    margin-top: 0.6rem;
-    padding: 0.75rem 0.8rem;
+    margin-top: 0.35rem;
+    top: 0.35rem;
+    padding: 0.42rem 0.58rem;
+    width: min(1120px, 96vw);
+  }
+
+  .brand {
+    font-size: 0.9rem;
+    line-height: 1.1;
   }
 
   .nav {
-    gap: 0.45rem;
+    display: none;
   }
 
   .theme-switcher {
-    width: 100%;
-    justify-content: center;
-    margin-top: 0.2rem;
+    width: auto;
+    margin-top: 0;
+    gap: 0.3rem;
+  }
+
+  .theme-dot {
+    width: 14px;
+    height: 14px;
+  }
+
+  .contact-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mobile-dock {
+    width: min(560px, 96vw);
+    padding: 0.45rem;
+    bottom: 0.45rem;
+  }
+
+  .mobile-dock a {
+    font-size: 0.74rem;
+    padding: 0.2rem 0.4rem;
   }
 }
 
