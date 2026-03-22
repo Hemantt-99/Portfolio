@@ -1105,15 +1105,25 @@ h2 {
   }
 
   .site-header {
-    margin-top: 0.35rem;
-    top: 0.35rem;
-    padding: 0.42rem 0.58rem;
-    width: min(1120px, 96vw);
+    margin-top: 0.2rem;
+    top: 0.2rem;
+    padding: 0.28rem 0.45rem;
+    width: min(1120px, 97vw);
+    border-radius: 12px;
+    min-height: 34px;
+    gap: 0.35rem;
   }
 
   .brand {
-    font-size: 0.9rem;
-    line-height: 1.1;
+    width: auto;
+    max-width: 50vw;
+    font-size: 0.76rem;
+    line-height: 1;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-shadow: none;
   }
 
   .nav {
@@ -1123,12 +1133,13 @@ h2 {
   .theme-switcher {
     width: auto;
     margin-top: 0;
-    gap: 0.3rem;
+    gap: 0.24rem;
+    margin-left: auto;
   }
 
   .theme-dot {
-    width: 14px;
-    height: 14px;
+    width: 11px;
+    height: 11px;
   }
 
   .contact-cta {
@@ -1137,14 +1148,40 @@ h2 {
   }
 
   .mobile-dock {
-    width: min(560px, 96vw);
-    padding: 0.45rem;
-    bottom: 0.45rem;
+    width: min(560px, 94vw);
+    padding: 0.28rem 0.2rem;
+    bottom: 0.28rem;
+    border-radius: 10px;
+    gap: 0.1rem;
   }
 
   .mobile-dock a {
-    font-size: 0.74rem;
-    padding: 0.2rem 0.4rem;
+    font-size: 0.62rem;
+    padding: 0.14rem 0.18rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.05;
+    gap: 0.08rem;
+  }
+
+  .mobile-dock a i {
+    font-size: 0.64rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header {
+    padding: 0.24rem 0.38rem;
+  }
+
+  .brand {
+    max-width: 44vw;
+    font-size: 0.72rem;
+  }
+
+  .mobile-dock a span {
+    font-size: 0.58rem;
   }
 }
 
